@@ -17,6 +17,7 @@ Welcome to the VRCAvatars3Validator wiki!
 - put in `Rules` folder
 
 ## ValidateResult
+
 - Target : fix target
 - ResultType
   - have 2 types
@@ -25,6 +26,16 @@ Welcome to the VRCAvatars3Validator wiki!
 - Result Message : detail of result of validation
 - [optional] Solution Message : how to fix
 - [optional] AutoFix : function of auto fix
+
+## Multilingal support
+
+1. It replaces text that multilingal support to `Localize.Translate("hoge")`.
+  - "hoge" : word had never use to multilingal support
+2. Add "hoge" to `LanguagePack.cs`
+  1. Duplicate key-value pair line
+  2. Replace key and value (value is english style)
+3. Click `Fetch` in `Langs/EN.asset` and `Langs/JP.asset` etc
+4. Click `Toggle Enabled` and replace value to each language style
 
 # How to add new rule
 
