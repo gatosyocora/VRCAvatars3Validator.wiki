@@ -6,8 +6,11 @@ Welcome to the VRCAvatars3Validator wiki!
 - implement `IRule` interface
   - property `RuleSummary` : Rule summary (show in tool window)
   - function `Validate` function : validate to avatar. 
-    - args : VRCAvatarDescriptor, ValidatorSettings
-    - return : IEnumerable<ValidateResult> : results of validation
+    - args
+      - VRCAvatarDescriptor : validated avatar
+      - RuleItemOptions : settingable options in each rule
+    - return
+      - IEnumerable<ValidateResult> : results of validation
 - [optional] implement `Settingable` interface
   - function `OnGUI` : GUI for rule settings (show in settings window)
   - It can be having settable validation to each rule
